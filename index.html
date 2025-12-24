@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Todo</h1>
+    <div class="Container">
+      <img src="images/Rectangle 2.png" alt="img" class="bgImage" />
+      <div class="clockContainer">
+        <p class="DateText" id="Day">tuesday</p>
+        <p class="DateText" id="TimeNow" style="font-size: 50px">5:00 AM</p>
+      </div>
+
+      <div class="inputField">
+        <input type="text" class="input" id="input" />
+        <button id="buttonClick" class="addButton">
+          <img src="images/akar-icons_plus.svg" alt="img" />
+        </button>
+      </div>
+
+      <div class="ScrollingFrame" id="scrollingFrame">
+        <div class="todoContainer" id="template">
+          <div class="nameTitleContainer" data-name="Frame">
+            <p class="titleText" id="TextTitle" data-name="TextLabel">Dinner</p>
+            <p class="subtitleText" id="timestamp" data-name="TimestampLabel">
+              today at 5 pm
+            </p>
+          </div>
+          <div class="buttonContainer" data-name="ButtonFrame">
+            <img
+              src="images/unselected.svg"
+              alt="uns"
+              class="buttons"
+              data-name="SelectButton"
+            />
+            <img
+              src="images/trash.svg"
+              alt="trash"
+              class="buttons"
+              data-name="DeleteButton"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
